@@ -1,0 +1,102 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    color: white;
+}
+
+header {
+    position: relative;
+    flex-direction: column;
+    height: 100vh;
+
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 298px;
+
+}
+
+nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+}
+
+.video1 {
+    top: 0;
+    position: absolute;
+    z-index: -1;
+    width: 1920px;
+
+
+}
+
+main {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    padding-left: 310px;
+
+}
+
+main div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+    padding: 4.5px;
+}
+
+.p_iunfkjvnkalblb {
+    border: 2px solid white;
+    padding: 10px 42px;
+    margin-top: 18px;
+}
+
+.hbd {
+    position: relative;
+    flex-direction: column;
+    height: 100vh;
+}
+
+
+.video2 {
+    top: 0;
+    position: absolute;
+    z-index: -1;
+    width: 1920px;
+
+}
+
+
+.hj {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    padding-left: 310px;
+
+}
+
+.hj div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 225vh;
+    padding: 4.5px;
+
+}
+
+.p_iunfkjvnkalblb {
+    border: 2px solid white;
+    padding: 10px 42px;
+    margin-top: 18px;
+}
